@@ -5,7 +5,11 @@ All notable changes to `xingo-statla` are recorded here. The format follows
 follows [Semantic Versioning](https://semver.org/); before 1.0, a minor
 version may change the public API.
 
-## [Unreleased]
+## [0.2.1] — 2026-11-29
+
+The example `timing` and documentation; no change to the library (`src/`
+is that of 0.2.0) and no change of dependency: a patch release of the 0.2
+line.
 
 ### Added
 
@@ -17,6 +21,22 @@ version may change the public API.
   their `f64` runs; every call is timed over 21 calibrated rounds with its
   setup outside the clock (median, minimum, maximum), with the load
   average in the header. No change to the library.
+
+### Compatibility
+
+* The dependencies stay as in 0.2.0: `xingo-sparse` `0.6.0` (that is
+  `^0.6.0`, with `default-features = false`, so its feature `simd` does
+  not come in through this crate) and the dev-dependency `xingo-extprec`
+  `0.2.0`. A new build resolves `xingo-sparse` 0.6.1, which changes no bit
+  of any result of 0.6.0, and every pinned bit of this crate's tests is
+  unchanged with either. What 0.6.1 can change is the time of the `f64`
+  path of `NaiveDense` and of `Amd`: the symmetric shift-invert
+  (`SymShiftInvert`, `eigsh_near`) orders, factorizes and solves through
+  `SupernodalLdl<f64, NaiveDense>`, which now runs register-tiled kernels
+  in its updates and solves and the faster `Amd`; the general one
+  (`ShiftInvert`, `eigs_near`) runs on `Lu`, and `Cholesky::factor` on
+  `NaiveDense::potrf`, which 0.6.1 does not change. The tables of
+  "Measured time" were measured with 0.6.0 and not again.
 
 ### Documentation
 
@@ -244,5 +264,6 @@ aarch64 machine only; the literature of the chapters is cited from memory;
 the logarithm of the generator in double-double has a measured, not
 proven, bound.
 
+[0.2.1]: https://github.com/StrategicProjects/xingo-statla/releases/tag/v0.2.1
 [0.2.0]: https://github.com/StrategicProjects/xingo-statla/releases/tag/v0.2.0
 [0.1.0]: https://github.com/StrategicProjects/xingo-statla/releases/tag/v0.1.0

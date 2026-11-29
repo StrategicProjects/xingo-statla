@@ -299,7 +299,7 @@ And of the implementation:
 
 On an idle Apple M2 Pro (macOS, mains power, no other build or test
 running, load average 1.5–3.1 from the desktop), release build of the
-workspace at 0.2.0, 2026-11-28, by
+workspace at 0.2.0 (with `xingo-sparse` 0.6.0), 2026-11-28, by
 `cargo run --release -p xingo-statla --example timing`, five runs. Each
 run times every call over 21 rounds of about 20 ms (calibrated; a call
 longer than a round is timed once per round), with the setup (a clone of
@@ -451,7 +451,7 @@ internal); `rand` or `libm` as dependencies.
 
 ## Known limitations
 
-What is still open in 0.2, each in one sentence. The ones that can be
+What is still open in 0.2.1, each in one sentence. The ones that can be
 closed have an issue.
 
 1. **Interior `which` without shift-invert** (`SM` on an indefinite
@@ -481,8 +481,10 @@ closed have an issue.
    and are marked so in the chapters.
 7. **Timings:** measured by the example `timing` on one idle machine
    (Apple M2 Pro), and only as orders of magnitude, by the older harnesses,
-   on one shared x86_64 (see "Measured time"); nothing in the test suite
-   checks a time.
+   on one shared x86_64 (see "Measured time"), with `xingo-sparse` 0.6.0:
+   0.6.1 can change the time, not the bits, of the `SupernodalLdl` under
+   `eigsh_near`, and the tables were not measured again; nothing in the
+   test suite checks a time.
 
 ## Design notes
 

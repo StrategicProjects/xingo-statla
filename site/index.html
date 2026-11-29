@@ -403,7 +403,7 @@ assert_eq!(below, <span class="c-flag">33</span>);  <span class="c-cmt">// λ be
 
   <section id="limits">
     <div class="wrap">
-      <h2>Known limitations of 0.2</h2>
+      <h2>Known limitations of 0.2.1</h2>
       <p class="sub">What is still open, each in one sentence. The ones that can be closed have an issue.</p>
       <div class="card scroll">
         <table class="cmp">
@@ -414,7 +414,7 @@ assert_eq!(below, <span class="c-flag">33</span>);  <span class="c-cmt">// λ be
             <tr><td>The public operators <code>ShiftInvert</code> and <code>SymShiftInvert</code> keep a copy of <code>A − σI</code> for the refinement; the drivers <code>eigs_near</code> and <code>eigsh_near</code> do not.</td></tr>
             <tr><td>s390x runs in CI under emulation (QEMU), not on hardware; no x86_64 CPU without SSE2 or with AVX-512 was tried.</td></tr>
             <tr><td>The literature in the chapters was checked against Crossref, the publishers and the ARPACK and LAPACK sources; the subsection and theorem numbers inside the books could not be, and are marked so.</td></tr>
-            <tr><td>Timings were measured by the example <code>timing</code> on one idle machine (Apple M2 Pro), and only as orders of magnitude on one shared x86_64; no test checks a time.</td></tr>
+            <tr><td>Timings were measured by the example <code>timing</code> on one idle machine (Apple M2 Pro), with <code>xingo-sparse</code> 0.6.0, and only as orders of magnitude on one shared x86_64; 0.6.1 of <code>xingo-sparse</code> can change the time, not the bits, under <code>eigsh_near</code> (not measured); no test checks a time.</td></tr>
           </tbody>
         </table>
       </div>

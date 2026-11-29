@@ -11,7 +11,7 @@
 # archives for the DOI. The values must stay equal to the workspace's.
 [package]
 name = "xingo-statla"
-version = "0.2.0"
+version = "0.2.1"
 description = "Updatable and matrix-free linear algebra for statistics: QR and Cholesky with rank-1 updates and downdates, randomized and truncated SVD, and ARPACK-style eigs/eigsh by Krylov-Schur restarted Lanczos/Arnoldi over a linear-operator trait"
 edition = "2024"
 rust-version = "1.90"
