@@ -56,7 +56,7 @@ faer = ["xingo-sparse/faer"]
 # `xingo-sparse` (`Real`, `DenseBlock`, `CscMatrix`, `LuOptions`,
 # `KktError`), and `SymShiftInvert` needs `KktForm::Indefinite`, new in
 # 0.6.0.
-xingo-sparse = { version = "0.6.0", default-features = false }
+xingo-sparse = { version = ">=0.6.0, <0.8.0", default-features = false }
 
 [dev-dependencies]
 # Without the default features `fork` and `timeout` (no test uses them):
