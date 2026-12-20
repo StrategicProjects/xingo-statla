@@ -451,7 +451,7 @@ internal); `rand` or `libm` as dependencies.
 
 ## Known limitations
 
-What is still open in 0.2.1, each in one sentence. The ones that can be
+What is still open in 0.2.2, each in one sentence. The ones that can be
 closed have an issue.
 
 1. **Interior `which` without shift-invert** (`SM` on an indefinite

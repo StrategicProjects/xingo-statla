@@ -5,6 +5,18 @@ All notable changes to `xingo-statla` are recorded here. The format follows
 follows [Semantic Versioning](https://semver.org/); before 1.0, a minor
 version may change the public API.
 
+## [0.2.2] — 2026-12-19
+
+Accepts `xingo-sparse` 0.7: the requirement goes from `>=0.6.0, <0.7.0` to
+`>=0.6.0, <0.8.0`. No change to the library (`src/` is that of 0.2.0) and
+the same bits; built and tested against `xingo-sparse` 0.6.3 and 0.7.0.
+
+### Changed
+
+* The dependency `xingo-sparse` may be 0.6 or 0.7.
+* The dev-dependency `xingo-extprec` is 0.2.2, the first that accepts
+  `xingo-sparse` 0.7.
+
 ## [0.2.1] — 2026-11-29
 
 The example `timing` and documentation; no change to the library (`src/`
@@ -264,6 +276,7 @@ aarch64 machine only; the literature of the chapters is cited from memory;
 the logarithm of the generator in double-double has a measured, not
 proven, bound.
 
+[0.2.2]: https://github.com/StrategicProjects/xingo-statla/releases/tag/v0.2.2
 [0.2.1]: https://github.com/StrategicProjects/xingo-statla/releases/tag/v0.2.1
 [0.2.0]: https://github.com/StrategicProjects/xingo-statla/releases/tag/v0.2.0
 [0.1.0]: https://github.com/StrategicProjects/xingo-statla/releases/tag/v0.1.0
